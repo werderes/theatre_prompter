@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.vscode/
+dist/
+build/
+*.spec
+model/
+# Model Vosk jest duży, nie wrzucamy go do repo
+vosk-model-*/

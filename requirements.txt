@@ -1,0 +1,7 @@
+vosk
+sounddevice
+python-osc
+customtkinter
+thefuzz
+pyaudio
+numpy

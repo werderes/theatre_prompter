@@ -1,0 +1,17 @@
+# Przykład formatu skryptu
+# Linie zaczynające się od [CUE ...] to komendy dla światła.
+# Komenda zostanie wysłana GDY APLIKACJA USŁYSZY TEKST POWYŻEJ NIEJ.
+
+ROMEO:
+Cicho! Co za blask strzelił tam u okna?
+To jest wschód słońca, a Julia jest słońcem!
+[CUE 101] "Go Sequence 1"
+
+Wzejdź, cudne słońce, zgładź zazdrosny księżyc,
+Który już zbladł i choruje ze złości
+[CUE 102] "Go +"
+
+Że ty, jej służka kurwa, jesteś od niej piękniejsza;
+Nie bądź jej służką, skoro jest tak zawistna.
+Jej szata westalki jest zzieleniała
+[CUE 103] "Goto Cue 5 Please"
